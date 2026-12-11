@@ -23,7 +23,7 @@ var timer_generation := 0
 var rng := RandomNumberGenerator.new()
 
 func _ready() -> void:
-	ThemeDB.get_default_theme().default_font = load("res://fonts/NotoSansCJKsc-Regular.otf")
+	ThemeDB.get_default_theme().default_font = load("res://fonts/ExampleUICJK-Regular.otf")
 	rng.randomize()
 	var save := ConfigFile.new()
 	if save.load("user://finger-guess.cfg") == OK: saved_score = int(save.get_value("game","score",0))

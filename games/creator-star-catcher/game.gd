@@ -25,7 +25,7 @@ var last_jump_cycle := 0
 var audio_enabled := true
 
 func _ready() -> void:
-	ThemeDB.get_default_theme().default_font = load("res://fonts/NotoSansCJKsc-Regular.otf")
+	ThemeDB.get_default_theme().default_font = load("res://fonts/ExampleUICJK-Regular.otf")
 	rng.randomize()
 	$BtnStart/Hit.pressed.connect(start_game)
 	$Instruction_Control/Text.text = config.keyboardHint

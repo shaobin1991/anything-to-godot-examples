@@ -20,17 +20,6 @@
       "license": "MIT (upstream repository declaration)"
     },
     {
-      "file": "assets/texture/bg02.png",
-      "sha256": "1f07b9a99bb08725cac1741ce71e1c1d459309bc6300eaf2c720aa7021077a14",
-      "source_paths": [
-        "airplane/assets/res/texture/bg01.png",
-        "airplane/assets/res/texture/bg02.png",
-        "res/texture/bg01.png",
-        "res/texture/bg02.png"
-      ],
-      "license": "MIT (upstream repository declaration)"
-    },
-    {
       "file": "assets/texture/fightBoxBlood02a.png",
       "sha256": "76b1161f7e121dd21f69d0506b67d0116ea120d6fa05d6f18bc9868b1451ab3d",
       "source_paths": [

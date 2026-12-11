@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+import zipfile
 from unittest.mock import patch
 import share_runtime
 
@@ -43,6 +44,8 @@ class RuntimeSharingTests(unittest.TestCase):
             config = json.loads(share_runtime.CONFIG.search(text)[1])
             self.assertEqual(config["mainPack"], "index.pck")
             self.assertIn("../runtime/", text)
+            self.assertEqual(text.count("<!-- runtime-cache:start -->"), 1)
+            self.assertLess(text.index("<!-- runtime-cache:start -->"), text.index('<script src="../runtime/'))
         self.assertEqual(self.compact()["after_bytes"], report["after_bytes"])
 
     def test_different_runtime_kept_separate_then_obsolete_bundle_removed(self):
@@ -59,6 +62,20 @@ class RuntimeSharingTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.compact()
         self.assertTrue((self.site / "first/index.wasm").exists())
+
+    def test_prior_runtime_retained_for_cached_pages(self):
+        for case in self.cases:
+            self.export(case["id"])
+        previous = self.root / "previous.zip"
+        with zipfile.ZipFile(previous, "w") as archive:
+            for suffix in share_runtime.SUFFIXES:
+                archive.writestr("godot" + suffix, b"previous" + suffix.encode())
+        with patch.object(share_runtime, "ROOT", self.root):
+            report = share_runtime.share_runtime(self.site, self.cases, previous)
+            self.assertEqual(len(report["retained_runtimes"]), 1)
+            self.assertEqual(len(list(self.site.rglob("*.wasm"))), 2)
+            self.assertEqual(share_runtime.share_runtime(self.site, self.cases, previous)["runtime_files"], report["runtime_files"])
+        self.assertEqual((self.site / "first/index.pck").read_bytes(), b"first")
 
 
 if __name__ == "__main__":

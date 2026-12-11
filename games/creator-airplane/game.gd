@@ -54,7 +54,7 @@ func _ready() -> void:
 		bg.mesh = mesh
 		var mat := StandardMaterial3D.new()
 		mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-		mat.albedo_texture = load("res://assets/texture/bg0%d.png" % (i + 1))
+		mat.albedo_texture = preload("res://assets/texture/bg01.png")
 		bg.material_override = mat
 		bg.position = Vector3(0, -20, -90 * i)
 		add_child(bg)

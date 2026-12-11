@@ -17,7 +17,7 @@ const BACKGROUND := Color8(249,246,235)
 const BROWN := Color8(172,157,142)
 const PALETTE := [[197,183,169],[233,221,209],[232,217,187],[235,160,99],[237,128,78],[237,100,75],[236,69,43],[231,197,90],[231,193,72],[232,197,66],[232,194,46],[233,191,24],[53,51,44],[216,96,187]]
 func _ready() -> void:
-	ThemeDB.get_default_theme().default_font = preload("res://fonts/NotoSansCJKsc-Regular.otf")
+	ThemeDB.get_default_theme().default_font = preload("res://fonts/ExampleUICJK-Regular.otf")
 	rng.randomize()
 	var saved := ConfigFile.new()
 	if saved.load(save_path)==OK: best = saved.get_value("game","best",0)

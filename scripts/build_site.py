@@ -39,7 +39,10 @@ def build(args):
         template_dest = profile / "share/godot/export_templates/4.7.2.stable"
     template_dest.mkdir(parents=True, exist_ok=True)
     for name in ["web_nothreads_debug.zip", "web_nothreads_release.zip"]:
-        shutil.copyfile(Path(args.templates) / name, template_dest / name)
+        template = Path(args.templates) / name
+        if name == "web_nothreads_release.zip" and args.release_template:
+            template = Path(args.release_template)
+        shutil.copyfile(template, template_dest / name)
     executable = str(Path(args.godot).resolve())
     version = subprocess.check_output([executable, "--version"], env=env, timeout=30).decode().strip()
     if not version.startswith(VERSION + ".stable"):
@@ -71,6 +74,7 @@ def build(args):
             source_digest.update(file.read_bytes())
         receipt = {"id": key, "godot": version, "configuration": "single-thread Web Release",
                    "stage": "raw export before shared runtime packaging",
+                   "release_template_sha256": hashlib.sha256((template_dest / "web_nothreads_release.zip").read_bytes()).hexdigest(),
                    "source_sha256": source_digest.hexdigest(),
                    "files": {file.name: hashlib.sha256(file.read_bytes()).hexdigest()
                              for file in sorted(output.iterdir()) if file.is_file()}}
@@ -88,7 +92,8 @@ def build(args):
         print(f"Partial build; gallery generation requires: {', '.join(missing)}")
         return
     generate_gallery(cases, site)
-    share_runtime(site, cases)
+    previous = Path(args.templates) / "web_nothreads_release.zip" if args.release_template else None
+    share_runtime(site, cases, previous_template=previous)
     finalize_site(site, cases)
     total = sum(file.stat().st_size for file in site.rglob("*") if file.is_file())
     if total > 950_000_000:
@@ -143,4 +148,5 @@ if __name__ == "__main__":
     parser.add_argument("--godot", required=True, help="Godot 4.7.2 executable")
     parser.add_argument("--templates", required=True, help="Directory containing the two no-thread Web templates")
     parser.add_argument("--cases", nargs="*", help="Rebuild selected cases in the fixed output tree")
+    parser.add_argument("--release-template", help="Optional compiled release ZIP; leaves project presets unchanged")
     build(parser.parse_args())

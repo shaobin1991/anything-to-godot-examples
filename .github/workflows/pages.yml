@@ -19,7 +19,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,8 +36,31 @@ jobs:
           key: godot-4.7.2-linux-x86-64-web-v1
       - name: Install official editor and templates
         run: python scripts/install_godot.py
+      - name: Cache compiled shared Web template
+        id: web-template
+        uses: actions/cache@v4
+        with:
+          path: .tools/optimized-template
+          key: web-template-${{ runner.os }}-${{ hashFiles('config/web-template.json', 'scripts/build_web_template.py', 'requirements-build.txt') }}
+      - name: Check out pinned Godot source
+        if: steps.web-template.outputs.cache-hit != 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: godotengine/godot
+          ref: ed1daf0bf001b61586d9930840f2f1394092c079
+          path: .tools/godot-source
+      - name: Set up pinned Emscripten
+        if: steps.web-template.outputs.cache-hit != 'true'
+        uses: emscripten-core/setup-emsdk@v16
+        with:
+          version: '4.0.11'
+      - name: Install template build dependencies
+        if: steps.web-template.outputs.cache-hit != 'true'
+        run: python -m pip install -r requirements-build.txt
+      - name: Compile or verify the shared template
+        run: python scripts/build_web_template.py
       - name: Export Web Release and generate gallery
-        run: python scripts/build_site.py --godot .tools/godot/Godot_v4.7.2-stable_linux.x86_64 --templates .tools/godot/templates
+        run: python scripts/build_site.py --godot .tools/godot/Godot_v4.7.2-stable_linux.x86_64 --templates .tools/godot/templates --release-template .tools/optimized-template/web_nothreads_release.zip
       - name: Install browser verification
         run: |
           python -m pip install -r requirements-validation.txt

@@ -10,6 +10,8 @@ Preserve the original game rules. If the source contains a defect, describe it i
 
 Run the repository check, rebuild the affected game, and verify its browser input under the gallery subpath. Keep complete screenshots and build logs in the ignored `.build/` directory. Summarize the relevant result in your contribution; do not add migration diaries or machine-specific paths to the project.
 
+Check resource-pack size and first-load transfers when adding assets. Include only needed resources; subset licensed fonts for fixed text and regenerate subsets when UI text changes. Use `scripts/measure_loading.py` against the intended host to distinguish compressed network bytes from decoded file sizes and game readiness. Shared runtime storage alone does not establish a fast first load.
+
 Reuse the documented build directories instead of creating numbered export or validation copies. Delete obsolete temporary outputs after verification. Keep the current build while it is being previewed; never remove another project's files or active dependencies.
 
 Report which original-source behavior you compared and which interaction you tested. Passing a script or browser check alone does not establish complete native-engine, visual, hardware-audio or SDK equivalence.

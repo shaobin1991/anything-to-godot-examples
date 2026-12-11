@@ -7,6 +7,7 @@ import re
 import threading
 from urllib.parse import unquote, urlsplit
 from playwright.sync_api import sync_playwright
+from runtime_cache_check import verify_runtime_cache, verify_previous_runtime
 
 ROOT = Path(__file__).resolve().parents[1]
 PREFIX = "/anything-to-godot-examples/"
@@ -168,6 +169,18 @@ def main(args):
             if args.channel:
                 launch["channel"] = args.channel
             browser = p.chromium.launch(**launch)
+            if len(cases) >= 2:
+                shared = json.loads((output / "runtime-sharing.json").read_text(encoding="utf-8"))["cases"]
+                matching = [row["id"] for row in shared if row["runtime"] == shared[0]["runtime"]]
+                report["runtime_cache"] = verify_runtime_cache(browser, base, matching[0], matching[-1])
+                print("Runtime cache PASS", flush=True)
+            runtime_manifest = json.loads((output / "runtime-sharing.json").read_text(encoding="utf-8"))
+            report["previous_runtime"] = []
+            for previous in runtime_manifest.get("retained_runtimes", []):
+                key = cases[0]["id"]
+                shell = (SITE / key / "index.html").read_text(encoding="utf-8")
+                report["previous_runtime"].append(verify_previous_runtime(browser, base, key, shell, previous))
+                print("Previous page runtime PASS", flush=True)
             home = browser.new_page(viewport={"width": 1280, "height": 900})
             home.goto(base)
             assert home.locator("article").count() == len(cases)
