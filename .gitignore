@@ -1,0 +1,8 @@
+**/.godot/
+**/*.import
+**/export_credentials.cfg
+_site/
+.build/
+.tools/
+__pycache__/
+*.pyc

@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="HitMole — open source Laya port"
+run/main_scene="res://Main.tscn"
+[display]
+window/size/viewport_width=800
+window/size/viewport_height=600
+window/stretch/mode="canvas_items"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(1,0.8,0.8,1)

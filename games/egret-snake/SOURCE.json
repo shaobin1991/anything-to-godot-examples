@@ -1,0 +1,11 @@
+{
+  "id": "egret-snake",
+  "title": "Snake",
+  "engine": "Egret",
+  "upstream": "https://github.com/barrychen38/snake/tree/700c8ffdbced02d8e185cdd42168cbc7a85adbbf",
+  "revision": "700c8ffdbced02d8e185cdd42168cbc7a85adbbf",
+  "license": "MIT",
+  "controls": "Arrow keys steer; holding a key accelerates. Space restarts after death.",
+  "limitations": "Keyboard behavior is adapted from the original sample.",
+  "assets": []
+}

@@ -1,0 +1,217 @@
+{
+  "id": "laya-hitmole",
+  "title": "HitMole",
+  "engine": "LayaAir",
+  "upstream": "https://github.com/victorruan/HitMole/tree/6084c875362f67b6866a636ba2d249617fe72384",
+  "revision": "6084c875362f67b6866a636ba2d249617fe72384",
+  "license": "MIT",
+  "controls": "Click Start, then click visible moles.",
+  "limitations": "The effective source timer is retained; its help image describes a different duration.",
+  "assets": [
+    {
+      "file": "assets/back.png",
+      "sha256": "81ff39deedef4aca0bf529698ee44d0e0039207d07ad729acd9f637bf3a393f6",
+      "source_paths": [
+        "bin/comp/back.png",
+        "laya/assets/comp/back.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/btn_restart.png",
+      "sha256": "4a726816d64ff70ae57bfbd05b780053cddf95e59432c45c54903a564645f8e3",
+      "source_paths": [
+        "laya/assets/comp/btn_restart.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/btn_start.png",
+      "sha256": "ac71bc3cb54f2836fc3d0d47c0d6fbd2100d0fcd223a2130899a17339ea11e77",
+      "source_paths": [
+        "laya/assets/comp/btn_start.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/clip_number.png",
+      "sha256": "b93f1460c9ae97e6479898267c614764e0167324d73b6fc155f3561d186bc7a2",
+      "source_paths": [
+        "laya/assets/comp/clip_number.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/hammer.png",
+      "sha256": "88e2275c75173add716e174a03d53880a355e32478152049c0406cfe8af69df5",
+      "source_paths": [
+        "laya/assets/comp/hammer.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/help.png",
+      "sha256": "aeb8183bc2a0329acf9b6eaee67fe994264a261dd55c6885b41b4205dbb30e3e",
+      "source_paths": [
+        "bin/comp/help.png",
+        "laya/assets/comp/help.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mask-01.png",
+      "sha256": "ff7e45402267e68ce76e8c4615608e2ff49784adf120b7d207dbc5e1c5858360",
+      "source_paths": [
+        "laya/assets/comp/mask-01.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mask-02.png",
+      "sha256": "30b2ec098e46d0ffa437e6a1afc0f20cc9b1f8d16e736f45a71b71cbda7cb7ba",
+      "source_paths": [
+        "laya/assets/comp/mask-02.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mask-03.png",
+      "sha256": "52b16c3e84cc4774f55a889c496e8de2df8c58dcb7e2eef322cb8bf41464e356",
+      "source_paths": [
+        "laya/assets/comp/mask-03.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mask-04.png",
+      "sha256": "8a62e8cf32e4913ac041c6821d400a95ac25541cfd82acd9dc0dfa3a57883861",
+      "source_paths": [
+        "laya/assets/comp/mask-04.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mask-05.png",
+      "sha256": "cde90834869f67f1ebefcca8f7170b4c14921717a8071677059f7cb3cb59ae04",
+      "source_paths": [
+        "laya/assets/comp/mask-05.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mask-06.png",
+      "sha256": "ea0acb4e5155096ec5e44912550c9e4bb8bd199782fc088efdf90136ee8b0389",
+      "source_paths": [
+        "laya/assets/comp/mask-06.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mask-07.png",
+      "sha256": "fcbbab446530a1ae58925fb01bf6881dcf4b1780dc097ca7f916c9dac2a53b30",
+      "source_paths": [
+        "laya/assets/comp/mask-07.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mask-08.png",
+      "sha256": "08b1b06d7ef35324860d615b72ddd37e53d1e1148e9ce89145064878cb538dfe",
+      "source_paths": [
+        "laya/assets/comp/mask-08.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mask-09.png",
+      "sha256": "60816e52c55b76a549b2fe50d3e47fa1aaa351980b5123e1305454208bdb0509",
+      "source_paths": [
+        "laya/assets/comp/mask-09.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mouse_hit_1.png",
+      "sha256": "c55cbed44489d6819ec68e9edf020be88b657557c6aae21559fcf02f2c0322b5",
+      "source_paths": [
+        "laya/assets/comp/mouse_hit_1.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mouse_hit_2.png",
+      "sha256": "a6896f4ac3dd402672468e2fee435922edc29c66f5d88ab846c9996a51f5338a",
+      "source_paths": [
+        "bin/comp/mouse_hit_2.png",
+        "laya/assets/comp/mouse_hit_2.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mouse_normal_1.png",
+      "sha256": "8be809e574befa77f6d79aaaa02e18c1237d45c8cae80d7b1de5138663f0b76b",
+      "source_paths": [
+        "laya/assets/comp/mouse_normal_1.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mouse_normal_2.png",
+      "sha256": "1f56aa59dd9fc159987292e4977abdd29a0a2328a5df8d5d5f688a59f3dfb423",
+      "source_paths": [
+        "bin/comp/mouse_normal_2.png",
+        "laya/assets/comp/mouse_normal_2.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/overBg.png",
+      "sha256": "48c6cbae7e689fd34477398a1e8e3bef6d4433391d07aed334d1b3daa9401271",
+      "source_paths": [
+        "laya/assets/comp/overBg.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/progress_time$bar.png",
+      "sha256": "c67f38b0a70d6b2521711fea9cfc7fb477b4b17c3e7c4f4f8b94d3dbfabc100c",
+      "source_paths": [
+        "laya/assets/comp/progress_time$bar.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/progress_time.png",
+      "sha256": "e2a36f63790913dfca56a962638838f3218ab7f7ee2a640ec12ee4e3d9e7feed",
+      "source_paths": [
+        "laya/assets/comp/progress_time.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/score_1.png",
+      "sha256": "2cbb56ac856155c89aaac7967c72b287f75f08004360da3d7b29f3a1478b11e2",
+      "source_paths": [
+        "laya/assets/comp/score_1.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/score_2.png",
+      "sha256": "4c6fb0e10cb6e605fc3a997f1d8ef755de0f1f672b6c1678ad3a8e902d1f5221",
+      "source_paths": [
+        "bin/comp/score_2.png",
+        "laya/assets/comp/score_2.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/total Score.png",
+      "sha256": "05cb5bd856e24714e04ff6e06138ffa6dc8417e24ddfff0b9bf948491235c08b",
+      "source_paths": [
+        "laya/assets/comp/total Score.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "unity-tictactoe",
+  "title": "Tic-Tac-Toe",
+  "engine": "Unity",
+  "upstream": "https://github.com/kadzyly/TicTacToe/tree/542ad1a79c2322e113b7c851b15c10b2a1b08d9a",
+  "revision": "542ad1a79c2322e113b7c851b15c10b2a1b08d9a",
+  "license": "MIT",
+  "controls": "Click a cell; wait for the opponent. Use Reset to start again.",
+  "limitations": "C# game rules are adapted to GDScript; full Unity coroutine and rendering parity is not claimed.",
+  "assets": [
+    {
+      "file": "assets/circle_icon.png",
+      "sha256": "ec4e62637bb85f0ceb2a1e1c8c479b32218ca6091f607cc16ecf05bc5a884b04",
+      "source_paths": [
+        "Assets/Resources/circle_icon.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/diamond_icon.png",
+      "sha256": "303674791ce93c2421b69a556493206ef3454a1b7f58527007c7a74032823068",
+      "source_paths": [
+        "Assets/Resources/diamond_icon.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/Empty.png",
+      "sha256": "e22604645b2c526ef031126d7e8487e17a37bf54a4bb22c547563fc188ee4f3d",
+      "source_paths": [
+        "Assets/Resources/Empty.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/LiberationSans.ttf",
+      "sha256": "e5b0af421ea2bfbc1ac8d251d647268087ae82786234c57f757d1f0b90fa8b49",
+      "license": "SIL Open Font License 1.1",
+      "source_paths": []
+    }
+  ]
+}

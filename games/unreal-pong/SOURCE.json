@@ -1,0 +1,11 @@
+{
+  "id": "unreal-pong",
+  "title": "Ping Pong",
+  "engine": "Unreal Engine",
+  "upstream": "https://github.com/rbmoman/pingpong/tree/b79906391a11bdc1e88078581cae512bdf4cad8f",
+  "revision": "b79906391a11bdc1e88078581cae512bdf4cad8f",
+  "license": "MIT",
+  "controls": "W/S move the paddle.",
+  "limitations": "The source reversed up/down motion and square glow are retained.",
+  "assets": []
+}

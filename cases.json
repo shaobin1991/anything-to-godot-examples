@@ -1,0 +1,132 @@
+[
+  {
+    "id": "cocos-2048",
+    "title": "2048",
+    "engine": "Cocos2d-x",
+    "upstream": "https://github.com/dzzhyk/2048_Game-Cocos2d-x/tree/136e44d521f836a1f96351e433d275b1ab86c2c8",
+    "revision": "136e44d521f836a1f96351e433d275b1ab86c2c8",
+    "license": "MIT",
+    "controls": "Click a mode, then swipe or use arrow keys. R restarts.",
+    "limitations": "Source-derived board reconstruction; original platform sharing is omitted. The public port uses Noto Sans CJK (OFL) instead of the source Microsoft YaHei font."
+  },
+  {
+    "id": "cocos-blockgame",
+    "title": "BlockGame",
+    "engine": "Cocos2d-x",
+    "upstream": "https://github.com/josue-lopes/BlockGame/tree/e380a5ec47de0166d3205cb2b27f9170b63e7297",
+    "revision": "e380a5ec47de0166d3205cb2b27f9170b63e7297",
+    "license": "MIT",
+    "controls": "Arrow keys move; Up rotates; hold Down to drop.",
+    "limitations": "Original cropped board framing and source rotation behavior are retained."
+  },
+  {
+    "id": "creator-flappy",
+    "title": "Flappy Bird",
+    "engine": "Cocos Creator",
+    "upstream": "https://github.com/Ade0408/FlappyBird/tree/91653b12158962b61eb8292413dd5b876610869e",
+    "revision": "91653b12158962b61eb8292413dd5b876610869e",
+    "license": "MIT",
+    "controls": "Click to start; click again to flap. Use the replay button after a collision.",
+    "limitations": "Movement follows a fixed 60 Hz step. The source ranking button has no handler."
+  },
+  {
+    "id": "creator-star-catcher",
+    "title": "Star Catcher",
+    "engine": "Cocos Creator",
+    "upstream": "https://github.com/iakud/star-catcher/tree/534c8ce4df87a3fc89ec161f5b2f08f9afa40f8c",
+    "revision": "534c8ce4df87a3fc89ec161f5b2f08f9afa40f8c",
+    "license": "MIT",
+    "controls": "A/D or Left/Right to move and catch stars.",
+    "limitations": "Source scene and animation configuration are adapted to Godot."
+  },
+  {
+    "id": "creator-airplane",
+    "title": "Airplane",
+    "engine": "Cocos Creator",
+    "upstream": "https://github.com/cocos/cocos-tutorial-airplane/tree/2aa02adc51144327a163356f019a77560eb04460",
+    "revision": "2aa02adc51144327a163356f019a77560eb04460",
+    "license": "MIT",
+    "controls": "Tap once to start, then hold and drag to move and fire.",
+    "limitations": "Simplified explosions; exhaust/cloud particles, decorative models and settlement animation remain incomplete. English UI labels replace the source Chinese labels. The source duplicates its H-pickup condition, so random pickups never produce S; this behavior is retained."
+  },
+  {
+    "id": "unity-tictactoe",
+    "title": "Tic-Tac-Toe",
+    "engine": "Unity",
+    "upstream": "https://github.com/kadzyly/TicTacToe/tree/542ad1a79c2322e113b7c851b15c10b2a1b08d9a",
+    "revision": "542ad1a79c2322e113b7c851b15c10b2a1b08d9a",
+    "license": "MIT",
+    "controls": "Click a cell; wait for the opponent. Use Reset to start again.",
+    "limitations": "C# game rules are adapted to GDScript; full Unity coroutine and rendering parity is not claimed."
+  },
+  {
+    "id": "unity-pong",
+    "title": "Pong",
+    "engine": "Unity",
+    "upstream": "https://github.com/enessfk/pong-game/tree/908c5313a2943835b16bfc219e9e873904fafaf4",
+    "revision": "908c5313a2943835b16bfc219e9e873904fafaf4",
+    "license": "MIT",
+    "controls": "Choose a mode. W/S and Up/Down move the paddles; Escape returns to the menu.",
+    "limitations": "Godot physics replaces Unity physics; trajectories may differ. Liberation Sans replaces the source proprietary font."
+  },
+  {
+    "id": "unreal-tetris",
+    "title": "Tetris",
+    "engine": "Unreal Engine",
+    "upstream": "https://github.com/Marron510/UnrealTetris/tree/65a85b85bdf399382d7b2116fff324dfaae086a3",
+    "revision": "65a85b85bdf399382d7b2116fff324dfaae086a3",
+    "license": "MIT",
+    "controls": "A/D move; S drops; Q rotates.",
+    "limitations": "Source input mapping is retained. The viewport is expanded to show the board bottom."
+  },
+  {
+    "id": "unreal-pong",
+    "title": "Ping Pong",
+    "engine": "Unreal Engine",
+    "upstream": "https://github.com/rbmoman/pingpong/tree/b79906391a11bdc1e88078581cae512bdf4cad8f",
+    "revision": "b79906391a11bdc1e88078581cae512bdf4cad8f",
+    "license": "MIT",
+    "controls": "W/S move the paddle.",
+    "limitations": "The source reversed up/down motion and square glow are retained."
+  },
+  {
+    "id": "laya-snake",
+    "title": "Snake Sample",
+    "engine": "LayaAir",
+    "upstream": "https://github.com/layabox/LayaAir/tree/cee668349119fd9a94e707c8c12152e84d520da7",
+    "revision": "cee668349119fd9a94e707c8c12152e84d520da7",
+    "license": "MIT",
+    "controls": "Arrow keys replace tilt input. R resets.",
+    "limitations": "The original interactive sample has no death or victory loop. Physical accelerometer input is not reproduced."
+  },
+  {
+    "id": "laya-hitmole",
+    "title": "HitMole",
+    "engine": "LayaAir",
+    "upstream": "https://github.com/victorruan/HitMole/tree/6084c875362f67b6866a636ba2d249617fe72384",
+    "revision": "6084c875362f67b6866a636ba2d249617fe72384",
+    "license": "MIT",
+    "controls": "Click Start, then click visible moles.",
+    "limitations": "The effective source timer is retained; its help image describes a different duration."
+  },
+  {
+    "id": "egret-snake",
+    "title": "Snake",
+    "engine": "Egret",
+    "upstream": "https://github.com/barrychen38/snake/tree/700c8ffdbced02d8e185cdd42168cbc7a85adbbf",
+    "revision": "700c8ffdbced02d8e185cdd42168cbc7a85adbbf",
+    "license": "MIT",
+    "controls": "Arrow keys steer; holding a key accelerates. Space restarts after death.",
+    "limitations": "Keyboard behavior is adapted from the original sample."
+  },
+  {
+    "id": "egret-finger-guess",
+    "title": "Finger Guess",
+    "engine": "Egret",
+    "upstream": "https://github.com/chenyinkai/egret-games/tree/e541ba79f25f8968d8f32c877d0abab5b9810b51",
+    "revision": "e541ba79f25f8968d8f32c877d0abab5b9810b51",
+    "license": "MIT",
+    "controls": "Choose which side wins, or choose a draw, before the timer expires.",
+    "limitations": "Choices and round timing follow the pinned source; no external ranking service is connected."
+  }
+]

@@ -1,0 +1,606 @@
+[gd_scene load_steps=26 format=3]
+[ext_resource type="Texture2D" path="res://assets/back.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/mouse_normal_1.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/mouse_hit_1.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/mask-01.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/score_1.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/mask-02.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/mask-03.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/mask-04.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/mask-05.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/mask-06.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/mask-07.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/mask-08.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/mask-09.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/progress_time.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/clip_number.png" id="15"]
+[sub_resource type="AtlasTexture" id="clip50"]
+atlas = ExtResource("15")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip51"]
+atlas = ExtResource("15")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip52"]
+atlas = ExtResource("15")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip53"]
+atlas = ExtResource("15")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip54"]
+atlas = ExtResource("15")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip55"]
+atlas = ExtResource("15")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip56"]
+atlas = ExtResource("15")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip57"]
+atlas = ExtResource("15")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip58"]
+atlas = ExtResource("15")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip59"]
+atlas = ExtResource("15")
+region = Rect2(0,0,18,24)
+
+[node name="Game" type="Node2D"]
+position = Vector2(0,0)
+rotation_degrees = 0
+
+[node name="Node2" type="Node2D" parent="."]
+position = Vector2(25,25)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="Node2"]
+texture = ExtResource("1")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="item0" type="Node2D" parent="."]
+position = Vector2(161,195)
+rotation_degrees = 0
+
+[node name="normal" type="Node2D" parent="item0"]
+position = Vector2(0,0)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item0/normal"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="hit" type="Node2D" parent="item0"]
+position = Vector2(0,15)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item0/hit"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="Node6" type="Node2D" parent="item0"]
+position = Vector2(-5,82)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="item0/Node6"]
+texture = ExtResource("4")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="scoreImg" type="Node2D" parent="item0"]
+position = Vector2(54,13)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item0/scoreImg"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-43.0,-15.0)
+scale = Vector2(1.0,1.0)
+
+[node name="item1" type="Node2D" parent="."]
+position = Vector2(349,194)
+rotation_degrees = 0
+
+[node name="normal" type="Node2D" parent="item1"]
+position = Vector2(0,0)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item1/normal"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="hit" type="Node2D" parent="item1"]
+position = Vector2(0,15)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item1/hit"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="Node11" type="Node2D" parent="item1"]
+position = Vector2(-5,82)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="item1/Node11"]
+texture = ExtResource("6")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="scoreImg" type="Node2D" parent="item1"]
+position = Vector2(54,13)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item1/scoreImg"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-43.0,-15.0)
+scale = Vector2(1.0,1.0)
+
+[node name="item2" type="Node2D" parent="."]
+position = Vector2(545,199)
+rotation_degrees = 0
+
+[node name="normal" type="Node2D" parent="item2"]
+position = Vector2(0,0)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item2/normal"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="hit" type="Node2D" parent="item2"]
+position = Vector2(0,15)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item2/hit"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="Node16" type="Node2D" parent="item2"]
+position = Vector2(-5,82)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="item2/Node16"]
+texture = ExtResource("7")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="scoreImg" type="Node2D" parent="item2"]
+position = Vector2(54,13)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item2/scoreImg"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-43.0,-15.0)
+scale = Vector2(1.0,1.0)
+
+[node name="item3" type="Node2D" parent="."]
+position = Vector2(134,286)
+rotation_degrees = 0
+
+[node name="normal" type="Node2D" parent="item3"]
+position = Vector2(0,0)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item3/normal"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="hit" type="Node2D" parent="item3"]
+position = Vector2(0,15)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item3/hit"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="Node21" type="Node2D" parent="item3"]
+position = Vector2(-5,82)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="item3/Node21"]
+texture = ExtResource("8")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="scoreImg" type="Node2D" parent="item3"]
+position = Vector2(54,13)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item3/scoreImg"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-43.0,-15.0)
+scale = Vector2(1.0,1.0)
+
+[node name="item4" type="Node2D" parent="."]
+position = Vector2(349,285)
+rotation_degrees = 0
+
+[node name="normal" type="Node2D" parent="item4"]
+position = Vector2(0,0)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item4/normal"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="hit" type="Node2D" parent="item4"]
+position = Vector2(0,15)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item4/hit"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="Node26" type="Node2D" parent="item4"]
+position = Vector2(-5,82)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="item4/Node26"]
+texture = ExtResource("9")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="scoreImg" type="Node2D" parent="item4"]
+position = Vector2(54,13)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item4/scoreImg"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-43.0,-15.0)
+scale = Vector2(1.0,1.0)
+
+[node name="item5" type="Node2D" parent="."]
+position = Vector2(552,287)
+rotation_degrees = 0
+
+[node name="normal" type="Node2D" parent="item5"]
+position = Vector2(0,0)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item5/normal"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="hit" type="Node2D" parent="item5"]
+position = Vector2(0,15)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item5/hit"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="Node31" type="Node2D" parent="item5"]
+position = Vector2(-5,82)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="item5/Node31"]
+texture = ExtResource("10")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="scoreImg" type="Node2D" parent="item5"]
+position = Vector2(54,13)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item5/scoreImg"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-43.0,-15.0)
+scale = Vector2(1.0,1.0)
+
+[node name="item6" type="Node2D" parent="."]
+position = Vector2(132,388)
+rotation_degrees = 0
+
+[node name="normal" type="Node2D" parent="item6"]
+position = Vector2(0,0)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item6/normal"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="hit" type="Node2D" parent="item6"]
+position = Vector2(0,15)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item6/hit"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="Node36" type="Node2D" parent="item6"]
+position = Vector2(-5,82)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="item6/Node36"]
+texture = ExtResource("11")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="scoreImg" type="Node2D" parent="item6"]
+position = Vector2(54,13)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item6/scoreImg"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-43.0,-15.0)
+scale = Vector2(1.0,1.0)
+
+[node name="item7" type="Node2D" parent="."]
+position = Vector2(349,388)
+rotation_degrees = 0
+
+[node name="normal" type="Node2D" parent="item7"]
+position = Vector2(0,0)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item7/normal"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="hit" type="Node2D" parent="item7"]
+position = Vector2(0,15)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item7/hit"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="Node41" type="Node2D" parent="item7"]
+position = Vector2(-5,82)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="item7/Node41"]
+texture = ExtResource("12")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="scoreImg" type="Node2D" parent="item7"]
+position = Vector2(54,13)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item7/scoreImg"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-43.0,-15.0)
+scale = Vector2(1.0,1.0)
+
+[node name="item8" type="Node2D" parent="."]
+position = Vector2(571,391)
+rotation_degrees = 0
+
+[node name="normal" type="Node2D" parent="item8"]
+position = Vector2(0,0)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item8/normal"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="hit" type="Node2D" parent="item8"]
+position = Vector2(0,15)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item8/hit"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="Node46" type="Node2D" parent="item8"]
+position = Vector2(-5,82)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="item8/Node46"]
+texture = ExtResource("13")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="scoreImg" type="Node2D" parent="item8"]
+position = Vector2(54,13)
+rotation_degrees = 0
+visible = false
+
+[node name="Art" type="Sprite2D" parent="item8/scoreImg"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-43.0,-15.0)
+scale = Vector2(1.0,1.0)
+
+[node name="timeBar" type="Node2D" parent="."]
+position = Vector2(9,8)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="timeBar"]
+texture = ExtResource("14")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="scoreNums" type="Node2D" parent="."]
+position = Vector2(-18,-5)
+rotation_degrees = 0
+
+[node name="item0" type="Node2D" parent="scoreNums"]
+position = Vector2(32,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item0"]
+texture = SubResource("clip50")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item1" type="Node2D" parent="scoreNums"]
+position = Vector2(50,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item1"]
+texture = SubResource("clip51")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item2" type="Node2D" parent="scoreNums"]
+position = Vector2(68,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item2"]
+texture = SubResource("clip52")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item3" type="Node2D" parent="scoreNums"]
+position = Vector2(86,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item3"]
+texture = SubResource("clip53")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item4" type="Node2D" parent="scoreNums"]
+position = Vector2(104,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item4"]
+texture = SubResource("clip54")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item5" type="Node2D" parent="scoreNums"]
+position = Vector2(122,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item5"]
+texture = SubResource("clip55")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item6" type="Node2D" parent="scoreNums"]
+position = Vector2(140,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item6"]
+texture = SubResource("clip56")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item7" type="Node2D" parent="scoreNums"]
+position = Vector2(158,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item7"]
+texture = SubResource("clip57")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item8" type="Node2D" parent="scoreNums"]
+position = Vector2(176,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item8"]
+texture = SubResource("clip58")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item9" type="Node2D" parent="scoreNums"]
+position = Vector2(194,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item9"]
+texture = SubResource("clip59")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)

@@ -1,0 +1,130 @@
+{
+  "id": "creator-star-catcher",
+  "title": "Star Catcher",
+  "engine": "Cocos Creator",
+  "upstream": "https://github.com/iakud/star-catcher/tree/534c8ce4df87a3fc89ec161f5b2f08f9afa40f8c",
+  "revision": "534c8ce4df87a3fc89ec161f5b2f08f9afa40f8c",
+  "license": "MIT",
+  "controls": "A/D or Left/Right to move and catch stars.",
+  "limitations": "Source scene and animation configuration are adapted to Godot.",
+  "assets": [
+    {
+      "file": "assets/mikado_outline_shadow.png",
+      "sha256": "1ccb4ad58cdc648ff4e5eaf212daf0175539158cf1df637b0db50eb3ddfb9e72",
+      "source_paths": [
+        "assets/mikado_outline_shadow.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/audio/jump.mp3",
+      "sha256": "fb60096b898ecc531e8fdc2fff4a597617080c8e3c82788b7f245907838ba408",
+      "source_paths": [
+        "assets/audio/jump.mp3"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/audio/score.mp3",
+      "sha256": "e2739da56e252d141938947b9157455590d6c8412a94322c45d238e2074791b6",
+      "source_paths": [
+        "assets/audio/score.mp3"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/background.jpg",
+      "sha256": "ffdcd46311bd909becc6e8def4b224dd89caf9aeb797f5ec76d02a019aee0546",
+      "source_paths": [
+        "assets/textures/background.jpg"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/btn_play.png",
+      "sha256": "8634e4be63c08d8f3769fa0698daae26171cb434bc8503f060a9446109f34c83",
+      "source_paths": [
+        "assets/textures/btn_play.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/ground.png",
+      "sha256": "065e382b8c3fabc9565d2a182dd4f89d5550839d1f5e73797e1ef798b5c67cc6",
+      "source_paths": [
+        "assets/textures/ground.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/PurpleMonster.png",
+      "sha256": "f242994eebfdfa573708faa99f8c56951c9091025ce3f4d2c7ff1c9b6c183343",
+      "source_paths": [
+        "assets/textures/PurpleMonster.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/star.png",
+      "sha256": "578cf3ede9d825d3f54f05d85a199728b221383b30cab67ad8f3a9993937ebe9",
+      "source_paths": [
+        "assets/textures/star.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/fx/fx_coinxiaosh_00.png",
+      "sha256": "4c89e970338213b3d3e438a3684af5bbe04f81936ca90b3b73243292640467eb",
+      "source_paths": [
+        "assets/textures/fx/fx_coinxiaosh_00.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/fx/fx_coinxiaosh_01.png",
+      "sha256": "bdb3ad65e4335bcae542be9526fc2ac451f3fb8fd2bc70ef7e5ce3aacc328ba1",
+      "source_paths": [
+        "assets/textures/fx/fx_coinxiaosh_01.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/fx/fx_coinxiaosh_02.png",
+      "sha256": "4a18af87b7cf41ce2180ca7284a18d5788121aa7376cc163fb4cd52b0b57a359",
+      "source_paths": [
+        "assets/textures/fx/fx_coinxiaosh_02.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/fx/fx_coinxiaosh_03.png",
+      "sha256": "260638403fb2db6662c5354d242401ccb374443ddc9416901ba41924baed6e9f",
+      "source_paths": [
+        "assets/textures/fx/fx_coinxiaosh_03.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/fx/fx_coinxiaosh_04.png",
+      "sha256": "f1c0824fcdd8904ec19c355cbc786df8264ce3e58cd6cefcfbebd328670128b5",
+      "source_paths": [
+        "assets/textures/fx/fx_coinxiaosh_04.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/textures/fx/fx_coinxiaosh_05.png",
+      "sha256": "82feb9753e09f5bd84a7190aad5025ad7147e0b3f38ceadc12695fbdacd1b9c4",
+      "source_paths": [
+        "assets/textures/fx/fx_coinxiaosh_05.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+      "license": "SIL Open Font License 1.1",
+      "source_paths": []
+    }
+  ]
+}

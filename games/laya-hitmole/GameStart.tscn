@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="Texture2D" path="res://assets/help.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/btn_start.png" id="2"]
+[sub_resource type="AtlasTexture" id="button3_0"]
+atlas = ExtResource("2")
+region = Rect2(0,0.0,178,75.0)
+
+[sub_resource type="AtlasTexture" id="button3_1"]
+atlas = ExtResource("2")
+region = Rect2(0,75.0,178,75.0)
+
+[node name="GameStart" type="Node2D"]
+position = Vector2(0,0)
+rotation_degrees = 0
+
+[node name="Node2" type="Node2D" parent="."]
+position = Vector2(38,55)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="Node2"]
+texture = ExtResource("1")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="startBtn" type="Node2D" parent="."]
+position = Vector2(311,437)
+rotation_degrees = 0
+
+[node name="Hit" type="TextureButton" parent="startBtn"]
+texture_normal = SubResource("button3_0")
+texture_hover = SubResource("button3_1")
+texture_pressed = SubResource("button3_1")

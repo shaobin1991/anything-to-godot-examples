@@ -1,0 +1,219 @@
+[gd_scene load_steps=19 format=3]
+[ext_resource type="Script" path="res://game.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/bg_day.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/bird0_0.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/land.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/land.png" id="5"]
+[ext_resource type="FontFile" path="res://assets/mikado_outline_shadow.fnt" id="6"]
+[ext_resource type="Texture2D" path="res://assets/tutorial.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/scorePanel.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/play_1.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/btnScore.png" id="10"]
+[ext_resource type="FontFile" path="res://assets/mikado_outline_shadow.fnt" id="11"]
+[ext_resource type="FontFile" path="res://assets/mikado_outline_shadow.fnt" id="12"]
+[ext_resource type="Texture2D" path="res://assets/glod.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/yinpai.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/new.png" id="15"]
+[sub_resource type="RectangleShape2D" id="shape5"]
+size = Vector2(34,24)
+
+[sub_resource type="RectangleShape2D" id="shape11"]
+size = Vector2(288,112)
+
+[sub_resource type="RectangleShape2D" id="shape15"]
+size = Vector2(288,112)
+
+[node name="Main" type="Node2D"]
+position = Vector2(144,256)
+script = ExtResource("1")
+
+[node name="bg_day" type="Node2D" parent="."]
+position = Vector2(0,0)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="bg_day"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(-144.0,-256.0)
+scale = Vector2(1.0,1.0)
+
+[node name="player" type="Area2D" parent="."]
+position = Vector2(-105,-6)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="player"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(-17.0,-12.0)
+scale = Vector2(0.7083333333333334,0.5)
+
+[node name="Collision" type="CollisionShape2D" parent="player"]
+position = Vector2(0,0)
+shape = SubResource("shape5")
+
+[node name="pipes" type="Node2D" parent="."]
+position = Vector2(0,0)
+scale = Vector2(1,1)
+
+[node name="land" type="Area2D" parent="."]
+position = Vector2(0,200)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="land"]
+texture = ExtResource("4")
+centered = false
+position = Vector2(-144.0,-56.0)
+scale = Vector2(0.8571428571428571,1.0)
+
+[node name="Collision" type="CollisionShape2D" parent="land"]
+position = Vector2(0,0)
+shape = SubResource("shape11")
+
+[node name="land2" type="Area2D" parent="."]
+position = Vector2(288,200)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="land2"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-144.0,-56.0)
+scale = Vector2(0.8571428571428571,1.0)
+
+[node name="Collision" type="CollisionShape2D" parent="land2"]
+position = Vector2(0,0)
+shape = SubResource("shape15")
+
+[node name="scoreLabel" type="Node2D" parent="."]
+position = Vector2(3.1,-208)
+scale = Vector2(1,1)
+
+[node name="Text" type="Label" parent="scoreLabel"]
+text = "0"
+offset_left = -16.665
+offset_top = -22.22
+offset_right = 16.665
+offset_bottom = 22.22
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_fonts/font = ExtResource("6")
+theme_override_font_sizes/font_size = 40
+
+[node name="tutorial" type="Node2D" parent="."]
+position = Vector2(6,-34)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="tutorial"]
+texture = ExtResource("7")
+centered = false
+position = Vector2(-57.0,-49.0)
+scale = Vector2(1.0,1.0)
+
+[node name="scorePanel" type="Node2D" parent="."]
+position = Vector2(-4,-415)
+scale = Vector2(1,1)
+
+[node name="scorePanel" type="Node2D" parent="scorePanel"]
+position = Vector2(2,0)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="scorePanel/scorePanel"]
+texture = ExtResource("8")
+centered = false
+position = Vector2(-113.0,-57.0)
+scale = Vector2(1.0,1.0)
+
+[node name="playButton" type="Node2D" parent="scorePanel"]
+position = Vector2(-56,101)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="scorePanel/playButton"]
+texture = ExtResource("9")
+centered = false
+position = Vector2(-54.5,-33.5)
+scale = Vector2(0.9819819819819819,0.9571428571428572)
+
+[node name="Hit" type="Button" parent="scorePanel/playButton"]
+offset_left = -54.5
+offset_top = -33.5
+offset_right = 54.5
+offset_bottom = 33.5
+flat = true
+focus_mode = 0
+
+[node name="rankButton" type="Node2D" parent="scorePanel"]
+position = Vector2(58,98)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="scorePanel/rankButton"]
+texture = ExtResource("10")
+centered = false
+position = Vector2(-52.5,-29.5)
+scale = Vector2(1.0,1.0)
+
+[node name="Hit" type="Button" parent="scorePanel/rankButton"]
+offset_left = -52.5
+offset_top = -29.5
+offset_right = 52.5
+offset_bottom = 29.5
+flat = true
+focus_mode = 0
+
+[node name="currentScoreLabel" type="Node2D" parent="scorePanel"]
+position = Vector2(73,-16)
+scale = Vector2(1,1)
+
+[node name="Text" type="Label" parent="scorePanel/currentScoreLabel"]
+text = "0"
+offset_left = -9.165
+offset_top = -12.22
+offset_right = 9.165
+offset_bottom = 12.22
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 22
+
+[node name="bestScoreLabel" type="Node2D" parent="scorePanel"]
+position = Vector2(73,26.9)
+scale = Vector2(1,1)
+
+[node name="Text" type="Label" parent="scorePanel/bestScoreLabel"]
+text = "0"
+offset_left = -9.165
+offset_top = -12.22
+offset_right = 9.165
+offset_bottom = 12.22
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_fonts/font = ExtResource("12")
+theme_override_font_sizes/font_size = 22
+
+[node name="glod" type="Node2D" parent="scorePanel"]
+position = Vector2(-64,6)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="scorePanel/glod"]
+texture = ExtResource("13")
+centered = false
+position = Vector2(-22.0,-22.0)
+scale = Vector2(1.0,1.0)
+
+[node name="silver" type="Node2D" parent="scorePanel"]
+position = Vector2(-64,6)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="scorePanel/silver"]
+texture = ExtResource("14")
+centered = false
+position = Vector2(-22.0,-22.0)
+scale = Vector2(1.0,1.0)
+
+[node name="new" type="Node2D" parent="scorePanel"]
+position = Vector2(2,-35)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="scorePanel/new"]
+texture = ExtResource("15")
+centered = false
+position = Vector2(-16.0,-7.0)
+scale = Vector2(1.0,1.0)

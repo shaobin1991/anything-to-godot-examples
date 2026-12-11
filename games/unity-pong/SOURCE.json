@@ -1,0 +1,52 @@
+{
+  "id": "unity-pong",
+  "title": "Pong",
+  "engine": "Unity",
+  "upstream": "https://github.com/enessfk/pong-game/tree/908c5313a2943835b16bfc219e9e873904fafaf4",
+  "revision": "908c5313a2943835b16bfc219e9e873904fafaf4",
+  "license": "MIT",
+  "controls": "Choose a mode. W/S and Up/Down move the paddles; Escape returns to the menu.",
+  "limitations": "Godot physics replaces Unity physics; trajectories may differ. Liberation Sans replaces the source proprietary font.",
+  "assets": [
+    {
+      "file": "assets/Ball.png",
+      "sha256": "82e8394a3122deb48992b7c6df384cba4b04bc389b776f3d26100c390815e091",
+      "source_paths": [
+        "Assets/Sprites/Ball.png",
+        "Assets/Sprites/Wall.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/bat_hit_ball.wav",
+      "sha256": "3e56b4b83fec58531c343d61d8490051c2bebaf4fe4b93caa307d679b873bbd0",
+      "source_paths": [
+        "Assets/Audio/bat_hit_ball.wav"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/Wall.png",
+      "sha256": "82e8394a3122deb48992b7c6df384cba4b04bc389b776f3d26100c390815e091",
+      "source_paths": [
+        "Assets/Sprites/Ball.png",
+        "Assets/Sprites/Wall.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/wp7347036.jpg",
+      "sha256": "3bd4f0a3f5d9b78096e33107c6196e85af39b180fc578c6d1376f53f3d12b066",
+      "source_paths": [
+        "Assets/Sprites/wp7347036.jpg"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/LiberationSans.ttf",
+      "sha256": "e5b0af421ea2bfbc1ac8d251d647268087ae82786234c57f757d1f0b90fa8b49",
+      "license": "SIL Open Font License 1.1",
+      "source_paths": []
+    }
+  ]
+}

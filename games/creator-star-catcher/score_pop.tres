@@ -1,0 +1,34 @@
+[gd_resource type="Animation" load_steps=7 format=3]
+[ext_resource type="Texture2D" path="res://assets/textures/fx/fx_coinxiaosh_00.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/fx/fx_coinxiaosh_01.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/fx/fx_coinxiaosh_02.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/fx/fx_coinxiaosh_03.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/fx/fx_coinxiaosh_04.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/fx/fx_coinxiaosh_05.png" id="6"]
+[resource]
+resource_name = "score_pop"
+length = 0.3333333333333333
+tracks/0/type = "value"
+tracks/0/path = NodePath("animRoot/pop:modulate")
+tracks/0/interp = 1
+tracks/0/keys = {"times":PackedFloat32Array(0,0.13333333333333333,0.16666666666666666),"transitions":PackedFloat32Array(1,1,1),"update":0,"values":[Color(1,1,1,1.0),Color(1,1,1,1.0),Color(1,1,1,0.0)]}
+
+tracks/1/type = "value"
+tracks/1/path = NodePath("animRoot/pop:scale")
+tracks/1/interp = 1
+tracks/1/keys = {"times":PackedFloat32Array(0,0.03333333333333333,0.08333333333333333),"transitions":PackedFloat32Array(1,1,1),"update":0,"values":[Vector2(1,1),Vector2(1.5,1.5),Vector2(1,1)]}
+
+tracks/2/type = "value"
+tracks/2/path = NodePath("animRoot/pop/Art:texture")
+tracks/2/interp = 1
+tracks/2/keys = {"times":PackedFloat32Array(0.03333333333333333,0.05,0.06666666666666667,0.08333333333333333,0.1,0.11666666666666667),"transitions":PackedFloat32Array(1,1,1,1,1,1),"update":1,"values":[ExtResource("1"),ExtResource("2"),ExtResource("3"),ExtResource("4"),ExtResource("5"),ExtResource("6")]}
+
+tracks/3/type = "value"
+tracks/3/path = NodePath("animRoot/score:modulate")
+tracks/3/interp = 1
+tracks/3/keys = {"times":PackedFloat32Array(0,0.016666666666666666,0.25,0.31666666666666665,0.3333333333333333),"transitions":PackedFloat32Array(1,1,1,1,1),"update":0,"values":[Color(1,1,1,1.0),Color(1,1,1,0.996078431372549),Color(1,1,1,0.996078431372549),Color(1,1,1,0.2),Color(1,1,1,0.0)]}
+
+tracks/4/type = "value"
+tracks/4/path = NodePath("animRoot/score:position")
+tracks/4/interp = 1
+tracks/4/keys = {"times":PackedFloat32Array(0,0.25),"transitions":PackedFloat32Array(1,1),"update":0,"values":[Vector2(0,0),Vector2(0,-92)]}

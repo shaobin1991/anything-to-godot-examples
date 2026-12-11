@@ -1,0 +1,189 @@
+[gd_scene load_steps=17 format=3]
+[ext_resource type="Texture2D" path="res://assets/overBg.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/total Score.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/btn_restart.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/clip_number.png" id="4"]
+[sub_resource type="AtlasTexture" id="button4_0"]
+atlas = ExtResource("3")
+region = Rect2(0,0.0,178,75.0)
+
+[sub_resource type="AtlasTexture" id="button4_1"]
+atlas = ExtResource("3")
+region = Rect2(0,75.0,178,75.0)
+
+[sub_resource type="AtlasTexture" id="clip6"]
+atlas = ExtResource("4")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip7"]
+atlas = ExtResource("4")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip8"]
+atlas = ExtResource("4")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip9"]
+atlas = ExtResource("4")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip10"]
+atlas = ExtResource("4")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip11"]
+atlas = ExtResource("4")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip12"]
+atlas = ExtResource("4")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip13"]
+atlas = ExtResource("4")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip14"]
+atlas = ExtResource("4")
+region = Rect2(0,0,18,24)
+
+[sub_resource type="AtlasTexture" id="clip15"]
+atlas = ExtResource("4")
+region = Rect2(0,0,18,24)
+
+[node name="GameOver" type="Node2D"]
+position = Vector2(0,0)
+rotation_degrees = 0
+
+[node name="Node2" type="Node2D" parent="."]
+position = Vector2(0,0)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="Node2"]
+texture = ExtResource("1")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(8.064516129032258,6.451612903225806)
+
+[node name="Node3" type="Node2D" parent="."]
+position = Vector2(16,11)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="Node3"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1.0,1.0)
+
+[node name="restartBtn" type="Node2D" parent="."]
+position = Vector2(158,266)
+rotation_degrees = 0
+
+[node name="Hit" type="TextureButton" parent="restartBtn"]
+texture_normal = SubResource("button4_0")
+texture_hover = SubResource("button4_1")
+texture_pressed = SubResource("button4_1")
+
+[node name="scoreNums" type="Node2D" parent="."]
+position = Vector2(122,131)
+rotation_degrees = 0
+
+[node name="item0" type="Node2D" parent="scoreNums"]
+position = Vector2(32,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item0"]
+texture = SubResource("clip6")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item1" type="Node2D" parent="scoreNums"]
+position = Vector2(50,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item1"]
+texture = SubResource("clip7")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item2" type="Node2D" parent="scoreNums"]
+position = Vector2(68,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item2"]
+texture = SubResource("clip8")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item3" type="Node2D" parent="scoreNums"]
+position = Vector2(86,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item3"]
+texture = SubResource("clip9")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item4" type="Node2D" parent="scoreNums"]
+position = Vector2(104,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item4"]
+texture = SubResource("clip10")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item5" type="Node2D" parent="scoreNums"]
+position = Vector2(122,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item5"]
+texture = SubResource("clip11")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item6" type="Node2D" parent="scoreNums"]
+position = Vector2(140,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item6"]
+texture = SubResource("clip12")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item7" type="Node2D" parent="scoreNums"]
+position = Vector2(158,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item7"]
+texture = SubResource("clip13")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item8" type="Node2D" parent="scoreNums"]
+position = Vector2(176,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item8"]
+texture = SubResource("clip14")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)
+
+[node name="item9" type="Node2D" parent="scoreNums"]
+position = Vector2(194,42)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="scoreNums/item9"]
+texture = SubResource("clip15")
+centered = false
+position = Vector2(0,0)
+scale = Vector2(1,1.0)

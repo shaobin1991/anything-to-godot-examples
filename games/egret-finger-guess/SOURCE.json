@@ -1,0 +1,261 @@
+{
+  "id": "egret-finger-guess",
+  "title": "Finger Guess",
+  "engine": "Egret",
+  "upstream": "https://github.com/chenyinkai/egret-games/tree/e541ba79f25f8968d8f32c877d0abab5b9810b51",
+  "revision": "e541ba79f25f8968d8f32c877d0abab5b9810b51",
+  "license": "MIT",
+  "controls": "Choose which side wins, or choose a draw, before the timer expires.",
+  "limitations": "Choices and round timing follow the pinned source; no external ranking service is connected.",
+  "assets": [
+    {
+      "file": "assets/5541c88bb1fd0_wx.jpg",
+      "sha256": "c493850d759aec6fccd929167dc90bff89b7975abff650d2278949ff34930686",
+      "source_paths": [
+        "fingerGuess/resource/assets/5541c88bb1fd0_wx.jpg"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/back.png",
+      "sha256": "7682ad5e5bfefeddab9ac1f5b10a511dc1b9840610040dcc3b63161fadb27838",
+      "source_paths": [
+        "fingerGuess/resource/assets/back.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/bg.jpg",
+      "sha256": "02cc2c3f044551e5883624ae14ac3e4a2c10268aac6e0153ee60c1bb63935829",
+      "source_paths": [
+        "fingerGuess/resource/assets/bg.jpg"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/bg.png",
+      "sha256": "c65f9a8823cf040724391c65572f64fc6534243cecde892b21336b97d9b2a939",
+      "source_paths": [
+        "fingerGuess/resource/assets/bg.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/btn_start.png",
+      "sha256": "dca54c5472fc6d63aa9a47983dc48e04353854f7ca6866e82ed5cb0e4fb4b080",
+      "source_paths": [
+        "fingerGuess/resource/assets/btn_start.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/egret_icon.png",
+      "sha256": "a4f0a1237be4b8a1663494d16a8bd56997040811633a55292a7938cb8200dc32",
+      "source_paths": [
+        "catchGold/resource/assets/egret_icon.png",
+        "earthRun/resource/assets/egret_icon.png",
+        "fingerGuess/resource/assets/egret_icon.png",
+        "football/resource/assets/egret_icon.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/end.png",
+      "sha256": "7edb4de47aefa816bb7ec39c1fd4a21d55f37843c373e1c8b75732e9f59ccf73",
+      "source_paths": [
+        "fingerGuess/resource/assets/end.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/end1.png",
+      "sha256": "c9611cc8aad51f57241798724199ba9d8495f1fda3ce82135ba0694f9349102a",
+      "source_paths": [
+        "fingerGuess/resource/assets/end1.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/fault.png",
+      "sha256": "36947c56c40a3661302e227d40cc310785ca9feea0f9831c4f26375624601f4d",
+      "source_paths": [
+        "fingerGuess/resource/assets/fault.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/go.png",
+      "sha256": "9ea0a550b6542f3e8cda3e6f5eef30fddba739c7614adb5fa56d2aa9cd42034f",
+      "source_paths": [
+        "fingerGuess/resource/assets/go.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/goon.png",
+      "sha256": "25b83ff49fa2cad1a03b48cd5af34ffbf923c45109a88e571ad5d957f5b3d18a",
+      "source_paths": [
+        "fingerGuess/resource/assets/goon.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/home.png",
+      "sha256": "615702585a88c81b143e1df0eb7db5de1979a16553a96aaf86eafe99cd568336",
+      "source_paths": [
+        "fingerGuess/resource/assets/home.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/left.png",
+      "sha256": "99e9aaffa69345d61fccdb52dfe4858bf536793349dab55ed86af4b753a36524",
+      "source_paths": [
+        "fingerGuess/resource/assets/left.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/left_press.png",
+      "sha256": "ecfbc4a902f6d46ac5ec457f03bf29fa8e0bfaeb573f75abd794c98175131f2c",
+      "source_paths": [
+        "fingerGuess/resource/assets/left_press.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/logo.png",
+      "sha256": "0f4d98f5428b04bf18573c7d512d4be0ca9e6c1c81fb49c7cf08819884609e90",
+      "source_paths": [
+        "fingerGuess/resource/assets/logo.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/middle.png",
+      "sha256": "78b6faecb92b7cbbc4c7b6fc671dc7bd57e0f60c6b282b8d40e51290a1a1c504",
+      "source_paths": [
+        "fingerGuess/resource/assets/middle.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/middle_press.png",
+      "sha256": "7752d350a1cf7b486d82b7da1c098cf339b35a9b1afccb475d53100812368e2b",
+      "source_paths": [
+        "fingerGuess/resource/assets/middle_press.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/paper.png",
+      "sha256": "3f1b7bdb6b7545afd6700f3ac8c987405d103f16027feea32fd3b2c180b80ad4",
+      "source_paths": [
+        "fingerGuess/resource/assets/paper.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/pause.png",
+      "sha256": "dd9bda7bb2ceb9e923879b33afc0a0c4026466f4778f70777471305c151ae986",
+      "source_paths": [
+        "fingerGuess/resource/assets/pause.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/pause_bg.png",
+      "sha256": "5e316b67b148efa4f1a890d5d2d8a82c919fadfdb13127f0bd43814f8ffba1d0",
+      "source_paths": [
+        "fingerGuess/resource/assets/pause_bg.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/rank.png",
+      "sha256": "51c5226d330f0e58934f50dcef556b3ccecd579d77a6f76a0e874d18f321d4b8",
+      "source_paths": [
+        "fingerGuess/resource/assets/rank.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/ready.png",
+      "sha256": "2041ead5ff9d1e52f623dd155669aca113f617f50288018af3a45b6af544bfe7",
+      "source_paths": [
+        "fingerGuess/resource/assets/ready.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/replay.png",
+      "sha256": "c6484d64049bcb9d92173b0d6cc15068e2e74ccee74923251100777ead4197c5",
+      "source_paths": [
+        "fingerGuess/resource/assets/replay.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/replay_btn.png",
+      "sha256": "e430de7da6bac8fbe790c3be4a2039bba138cd02005239e77c79abb2a402fd74",
+      "source_paths": [
+        "fingerGuess/resource/assets/replay_btn.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/right.png",
+      "sha256": "ea6a50c224fed630e0d3c1b4eb66e5bfe169029c6c34b16e371fb09371917363",
+      "source_paths": [
+        "fingerGuess/resource/assets/right.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/right_press.png",
+      "sha256": "d63b7e326bf20cffd3478ee003e09406708e8f68f5fd79460c342a1911a5c099",
+      "source_paths": [
+        "fingerGuess/resource/assets/right_press.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/rock.png",
+      "sha256": "852a1c12eebd2287dd993bafdfcf0b8d24b46f553ee3f4c8b54a59e6b7467dff",
+      "source_paths": [
+        "fingerGuess/resource/assets/rock.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/scissor.png",
+      "sha256": "2a065b6a9bb063c30b7c4a7b833f1d96e8ed3553227a28f454955ff80ee03b17",
+      "source_paths": [
+        "fingerGuess/resource/assets/scissor.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/top.png",
+      "sha256": "fae41a361e499cbe578059245ddd8302c06c3161481fef49180958d39eea2e21",
+      "source_paths": [
+        "fingerGuess/resource/assets/top.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/true.png",
+      "sha256": "1aaa486a1729b14bee6ee69ce32d437f1d8e206ebe73a6a10e9c5d9a58ad6d3a",
+      "source_paths": [
+        "fingerGuess/resource/assets/true.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+      "license": "SIL Open Font License 1.1",
+      "source_paths": []
+    }
+  ]
+}

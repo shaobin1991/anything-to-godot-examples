@@ -1,0 +1,50 @@
+{
+  "id": "cocos-2048",
+  "title": "2048",
+  "engine": "Cocos2d-x",
+  "upstream": "https://github.com/dzzhyk/2048_Game-Cocos2d-x/tree/136e44d521f836a1f96351e433d275b1ab86c2c8",
+  "revision": "136e44d521f836a1f96351e433d275b1ab86c2c8",
+  "license": "MIT",
+  "controls": "Click a mode, then swipe or use arrow keys. R restarts.",
+  "limitations": "Source-derived board reconstruction; original platform sharing is omitted. The public port uses Noto Sans CJK (OFL) instead of the source Microsoft YaHei font.",
+  "assets": [
+    {
+      "file": "assets/bgm.wav",
+      "sha256": "ca9439def61b28d8a6b86bd2fbfe1f5171dbf6b0e413d6e6d4d7e35e4fe89715",
+      "source_paths": [
+        "Resources/bgm.wav"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/button.wav",
+      "sha256": "3d29bc24e404e6e564adc787e852454812337686df0ad0a31b59a50fa2174c47",
+      "source_paths": [
+        "Resources/button.wav"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/eliminate.wav",
+      "sha256": "0e29478f4894a35fe09a327cfb95f53bcc620e2e3164df59858dd8fca5092902",
+      "source_paths": [
+        "Resources/eliminate.wav"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/generate.wav",
+      "sha256": "125c29003df831ac6f6187bb5aab2813902c0668e09ca81ac3d20fc77e9cff82",
+      "source_paths": [
+        "Resources/generate.wav"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+      "license": "SIL Open Font License 1.1",
+      "source_paths": []
+    }
+  ]
+}

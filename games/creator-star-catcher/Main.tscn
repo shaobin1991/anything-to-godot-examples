@@ -1,0 +1,117 @@
+[gd_scene load_steps=6 format=3]
+[ext_resource type="Script" path="res://game.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/background.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/PurpleMonster.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/btn_play.png" id="5"]
+[node name="StarCatcher" type="Node2D"]
+script = ExtResource("1")
+position = Vector2(480,320)
+
+[node name="background" type="Node2D" parent="."]
+position = Vector2(0,0)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="background"]
+texture = ExtResource("2")
+centered = false
+position = Vector2(-680.0,-380.0)
+scale = Vector2(2.65625,2.0994475138121547)
+
+[node name="ground" type="Node2D" parent="."]
+position = Vector2(0,250)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="ground"]
+texture = ExtResource("3")
+centered = false
+position = Vector2(-680.0,-125.0)
+scale = Vector2(5.3125,0.9765625)
+
+[node name="Player" type="Node2D" parent="."]
+position = Vector2(0,0)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="Player"]
+texture = ExtResource("4")
+centered = false
+position = Vector2(-39.0,-67)
+scale = Vector2(1.0,1.0)
+
+[node name="score" type="Node2D" parent="."]
+position = Vector2(0,-270)
+scale = Vector2(1,1)
+
+[node name="Text" type="Label" parent="score"]
+offset_left = -129.0
+offset_top = -25.0
+offset_right = 129.0
+offset_bottom = 25.0
+text = "Score: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 45
+theme_override_colors/font_color = Color(1.0,1.0,1.0,1.0)
+
+[node name="Instruction_Control" type="Node2D" parent="."]
+position = Vector2(368,250)
+scale = Vector2(1,1)
+
+[node name="Text" type="Label" parent="Instruction_Control"]
+offset_left = -85.835
+offset_top = -45.2
+offset_right = 85.835
+offset_bottom = 45.2
+text = "A：向左加速\nD：向右加速"
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(1.0,1.0,1.0,1.0)
+
+[node name="Instruction_Goal" type="Node2D" parent="."]
+position = Vector2(0,-200)
+scale = Vector2(1,1)
+
+[node name="Text" type="Label" parent="Instruction_Goal"]
+offset_left = -224.0
+offset_top = -25.2
+offset_right = 224.0
+offset_bottom = 25.2
+text = "在星星消失前拾取他们，获得分数！"
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(1.0,1.0,1.0,1.0)
+
+[node name="BtnStart" type="Node2D" parent="."]
+position = Vector2(0,50)
+scale = Vector2(1,1)
+
+[node name="Art" type="Sprite2D" parent="BtnStart"]
+texture = ExtResource("5")
+centered = false
+position = Vector2(-97.5,-28.5)
+scale = Vector2(1.0,1.0)
+
+[node name="Hit" type="Button" parent="BtnStart"]
+offset_left = -97.5
+offset_top = -28.5
+offset_right = 97.5
+offset_bottom = 28.5
+flat = true
+
+[node name="GameOver" type="Node2D" parent="."]
+position = Vector2(0,-40)
+scale = Vector2(1,1)
+visible = false
+
+[node name="Text" type="Label" parent="GameOver"]
+offset_left = -225.0
+offset_top = -75.0
+offset_right = 225.0
+offset_bottom = 75.0
+text = "Game Over"
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 60
+theme_override_colors/font_color = Color(0.9686274509803922,0.39215686274509803,0.39215686274509803,1.0)

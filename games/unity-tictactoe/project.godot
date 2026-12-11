@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="unity-tictactoe"
+run/main_scene="res://Main.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.06666667,0.0627451,0.19607843,1)

@@ -1,0 +1,11 @@
+{
+  "id": "unreal-tetris",
+  "title": "Tetris",
+  "engine": "Unreal Engine",
+  "upstream": "https://github.com/Marron510/UnrealTetris/tree/65a85b85bdf399382d7b2116fff324dfaae086a3",
+  "revision": "65a85b85bdf399382d7b2116fff324dfaae086a3",
+  "license": "MIT",
+  "controls": "A/D move; S drops; Q rotates.",
+  "limitations": "Source input mapping is retained. The viewport is expanded to show the board bottom.",
+  "assets": []
+}

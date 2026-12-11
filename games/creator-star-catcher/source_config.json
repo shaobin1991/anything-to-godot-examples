@@ -1,0 +1,134 @@
+{
+  "jumpHeight": 150,
+  "jumpDuration": 0.3,
+  "squashDuration": 0.1,
+  "maxMoveSpeed": 500,
+  "accel": 800,
+  "minStarDuration": 2.5,
+  "maxStarDuration": 5,
+  "keyboardHint": "A：向左加速\nD：向右加速",
+  "touchHint": "点击左半屏幕：向左加速\n点击右半屏幕：向右加速",
+  "textures": {
+    "492c193b-97a4-42f3-b7a9-6a6e4cecc0e9": {
+      "path": "res://assets/mikado_outline_shadow.png",
+      "rect": [
+        3,
+        3,
+        497,
+        232
+      ]
+    },
+    "11b8244c-b6d9-4577-b37e-627b95227848": {
+      "path": "res://assets/textures/background.jpg",
+      "rect": [
+        0,
+        0,
+        512,
+        362
+      ]
+    },
+    "f7635322-87f4-4d3a-9506-7cba16cd3f26": {
+      "path": "res://assets/textures/btn_play.png",
+      "rect": [
+        0,
+        0,
+        195,
+        57
+      ]
+    },
+    "426627d4-14ef-471b-afee-9c1658251aac": {
+      "path": "res://assets/textures/ground.png",
+      "rect": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    "a7d32fc1-4a29-491e-a5e2-0892063d35d0": {
+      "path": "res://assets/textures/PurpleMonster.png",
+      "rect": [
+        0,
+        0,
+        78,
+        67
+      ]
+    },
+    "8f8ba54f-70f6-4ca1-86d9-dddbd85e769d": {
+      "path": "res://assets/textures/star.png",
+      "rect": [
+        0,
+        4,
+        60,
+        66
+      ]
+    },
+    "5242c8a4-e156-4fac-b257-e7050449b7e2": {
+      "path": "res://assets/textures/fx/fx_coinxiaosh_00.png",
+      "rect": [
+        4,
+        3,
+        72,
+        74
+      ]
+    },
+    "520729dd-f230-4380-a337-824937834d45": {
+      "path": "res://assets/textures/fx/fx_coinxiaosh_01.png",
+      "rect": [
+        4,
+        3,
+        72,
+        74
+      ]
+    },
+    "8da41f75-bb51-4ce3-8612-c030112730b1": {
+      "path": "res://assets/textures/fx/fx_coinxiaosh_02.png",
+      "rect": [
+        4,
+        3,
+        72,
+        74
+      ]
+    },
+    "df7839a5-eb07-4795-92b3-765759cbd701": {
+      "path": "res://assets/textures/fx/fx_coinxiaosh_03.png",
+      "rect": [
+        4,
+        3,
+        72,
+        74
+      ]
+    },
+    "ae26f9e9-53d3-4db3-9c72-54f77153936f": {
+      "path": "res://assets/textures/fx/fx_coinxiaosh_04.png",
+      "rect": [
+        4,
+        4,
+        72,
+        73
+      ]
+    },
+    "c1404c51-8da9-45ee-9cff-e3bc60dc1b7d": {
+      "path": "res://assets/textures/fx/fx_coinxiaosh_05.png",
+      "rect": [
+        4,
+        5,
+        72,
+        72
+      ]
+    }
+  },
+  "audio": {
+    "dc194f1a-c8a5-46ca-aaf9-f03b70974af5": "res://assets/audio/jump.mp3",
+    "55d110b9-bab6-4d9d-9416-03e46904fa35": "res://assets/audio/score.mp3"
+  },
+  "groundY": -125,
+  "canvas": [
+    960,
+    640
+  ],
+  "pickRadius": 60,
+  "source_engine": "Cocos Creator 2.3.2",
+  "scoreAudio": "res://assets/audio/score.mp3",
+  "jumpAudio": "res://assets/audio/jump.mp3"
+}

@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3]
+[sub_resource type="StyleBoxEmpty" id="empty"]
+[sub_resource type="StyleBoxFlat" id="border"]
+bg_color = Color(0,0,0,0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.31401205,0.47035193,0.90943396,1)
+[node name="Cell" type="Button"]
+offset_right = 100.0
+offset_bottom = 100.0
+focus_mode = 0
+theme_override_styles/normal = SubResource("empty")
+theme_override_styles/hover = SubResource("empty")
+theme_override_styles/pressed = SubResource("empty")
+theme_override_styles/disabled = SubResource("empty")
+[node name="Icon" type="TextureRect" parent="."]
+offset_right = 100.0
+offset_bottom = 100.0
+mouse_filter = 2
+expand_mode = 1
+[node name="Border" type="Panel" parent="."]
+offset_right = 100.0
+offset_bottom = 100.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("border")

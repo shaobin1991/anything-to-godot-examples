@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Texture2D" path="res://assets/hammer.png" id="1"]
+[node name="Hammer" type="Node2D"]
+position = Vector2(0,0)
+rotation_degrees = -20
+
+[node name="hammer" type="Node2D" parent="."]
+position = Vector2(31,88)
+rotation_degrees = 0
+
+[node name="Art" type="Sprite2D" parent="hammer"]
+texture = ExtResource("1")
+centered = false
+position = Vector2(-56,-50)
+scale = Vector2(1.0,1.0)

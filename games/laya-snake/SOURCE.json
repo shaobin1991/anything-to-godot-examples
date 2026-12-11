@@ -1,0 +1,11 @@
+{
+  "id": "laya-snake",
+  "title": "Snake Sample",
+  "engine": "LayaAir",
+  "upstream": "https://github.com/layabox/LayaAir/tree/cee668349119fd9a94e707c8c12152e84d520da7",
+  "revision": "cee668349119fd9a94e707c8c12152e84d520da7",
+  "license": "MIT",
+  "controls": "Arrow keys replace tilt input. R resets.",
+  "limitations": "The original interactive sample has no death or victory loop. Physical accelerometer input is not reproduced.",
+  "assets": []
+}

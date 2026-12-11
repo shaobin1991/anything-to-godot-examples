@@ -1,0 +1,448 @@
+{
+  "id": "creator-airplane",
+  "title": "Airplane",
+  "engine": "Cocos Creator",
+  "upstream": "https://github.com/cocos/cocos-tutorial-airplane/tree/2aa02adc51144327a163356f019a77560eb04460",
+  "revision": "2aa02adc51144327a163356f019a77560eb04460",
+  "license": "MIT",
+  "controls": "Tap once to start, then hold and drag to move and fire.",
+  "limitations": "Simplified explosions; exhaust/cloud particles, decorative models and settlement animation remain incomplete. English UI labels replace the source Chinese labels. The source duplicates its H-pickup condition, so random pickups never produce S; this behavior is retained.",
+  "assets": [
+    {
+      "file": "assets/texture/bg01.png",
+      "sha256": "1f07b9a99bb08725cac1741ce71e1c1d459309bc6300eaf2c720aa7021077a14",
+      "source_paths": [
+        "airplane/assets/res/texture/bg01.png",
+        "airplane/assets/res/texture/bg02.png",
+        "res/texture/bg01.png",
+        "res/texture/bg02.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/texture/bg02.png",
+      "sha256": "1f07b9a99bb08725cac1741ce71e1c1d459309bc6300eaf2c720aa7021077a14",
+      "source_paths": [
+        "airplane/assets/res/texture/bg01.png",
+        "airplane/assets/res/texture/bg02.png",
+        "res/texture/bg01.png",
+        "res/texture/bg02.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/texture/fightBoxBlood02a.png",
+      "sha256": "76b1161f7e121dd21f69d0506b67d0116ea120d6fa05d6f18bc9868b1451ab3d",
+      "source_paths": [
+        "airplane/assets/res/texture/fightBoxBlood02a.png",
+        "res/texture/fightBoxBlood02a.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/texture/fightBoxBlood02b.png",
+      "sha256": "0e6a946a8a4395399c7de44123fd61bdcdcffca62799aa406866e3249bf3131e",
+      "source_paths": [
+        "airplane/assets/res/texture/fightBoxBlood02b.png",
+        "res/texture/fightBoxBlood02b.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/texture/fightBoxScore.png",
+      "sha256": "3d418cfe149632dadd7eb3844b590f5ad56473c49b5f3e77fcf1460ef511ef5f",
+      "source_paths": [
+        "airplane/assets/res/texture/fightBoxScore.png",
+        "res/texture/fightBoxScore.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/texture/fightBtn01.png",
+      "sha256": "d3d67aa28733651cffc32d2f3993f256f0f52c81df37835125de41d45c2165a8",
+      "source_paths": [
+        "airplane/assets/res/texture/fightBtn01.png",
+        "res/texture/fightBtn01.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/texture/fightBtn02.png",
+      "sha256": "fa6ec937c6c8f5290feeb6f8d8031cf9d9d91cfc5dca7d4e560a09fbfad6d3cd",
+      "source_paths": [
+        "airplane/assets/res/texture/fightBtn02.png",
+        "res/texture/fightBtn02.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/texture/fightIconGold.png",
+      "sha256": "5cf23dece97067bbe3b22979193f5e4fd439941f53f6a5e0dff2b440e45790dc",
+      "source_paths": [
+        "airplane/assets/res/texture/fightIconGold.png",
+        "res/texture/fightIconGold.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/texture/logo.png",
+      "sha256": "8cc65e6ea74cd0708c2b6821e41da3a6111108d3530400af226215d909a30085",
+      "source_paths": [
+        "airplane/assets/res/texture/logo.png",
+        "res/texture/logo.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/audio/music/bgm.mp3",
+      "sha256": "e21db2f10e85b7035ee2a99eecdc45936b9aeddd763d712f650c639f4e355cb9",
+      "source_paths": [
+        "airplane/assets/res/audio/music/bgm.mp3",
+        "res/audio/music/bgm.mp3"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/audio/sound/bullet1.mp3",
+      "sha256": "3a6c93358e918d27968be5881f8dc6c2798e9304b321532d66e76df62846dad7",
+      "source_paths": [
+        "airplane/assets/res/audio/sound/bullet1.mp3",
+        "res/audio/sound/bullet1.mp3"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/audio/sound/bullet2.mp3",
+      "sha256": "792f2c76f44254b81090628dc432292967dfcdae4dd1ad7616e45f8acea605ac",
+      "source_paths": [
+        "airplane/assets/res/audio/sound/bullet2.mp3",
+        "res/audio/sound/bullet2.mp3"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/audio/sound/button.mp3",
+      "sha256": "d89b01021670d4592af4d1f02bcc24aa923cde97c2e8052ef790ea2afe1eb316",
+      "source_paths": [
+        "airplane/assets/res/audio/sound/button.mp3",
+        "res/audio/sound/button.mp3"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/audio/sound/enemy.mp3",
+      "sha256": "8735cd57d0bf6b18cc02d3e1ec8ed4d73fa18e6c437073b131233a1481f9ae6e",
+      "source_paths": [
+        "airplane/assets/res/audio/sound/enemy.mp3",
+        "res/audio/sound/enemy.mp3"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/audio/sound/player.mp3",
+      "sha256": "c7db72e42f5f2de8902979ff24968401255b3ffede37c9242ad414ad59a99806",
+      "source_paths": [
+        "airplane/assets/res/audio/sound/player.mp3",
+        "res/audio/sound/player.mp3"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/bullet/bullet01.png",
+      "sha256": "c2346d7b1c8298a486ef00f6341a8355c8d0a4087ec7ee0dad4bced229f28436",
+      "source_paths": [
+        "airplane/assets/res/effect/bullet/bullet01.png",
+        "res/effect/bullet/bullet01.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/bullet/bullet02.png",
+      "sha256": "ac3de32be39a1026b06dd90432649d2cabca1e65475637087213c897a74fadcb",
+      "source_paths": [
+        "airplane/assets/res/effect/bullet/bullet02.png",
+        "res/effect/bullet/bullet02.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/bullet/bullet03.png",
+      "sha256": "5247df32f129a60fb272cd8c79200ac22f4d166faa845b644bfe086c8bd916f1",
+      "source_paths": [
+        "airplane/assets/res/effect/bullet/bullet03.png",
+        "res/effect/bullet/bullet03.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/bullet/bullet04.png",
+      "sha256": "39de3776b4db13af8337cf07e9dec1c2d554791b0d405f90b18a257d0ec47c20",
+      "source_paths": [
+        "airplane/assets/res/effect/bullet/bullet04.png",
+        "res/effect/bullet/bullet04.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/bullet/bullet05.png",
+      "sha256": "c39d2b2ffe701d1023b49c5bd2a179aed2e5c2bb157114dc8e1521906331ddd0",
+      "source_paths": [
+        "airplane/assets/res/effect/bullet/bullet05.png",
+        "res/effect/bullet/bullet05.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/cloud/effectsTextures136.png",
+      "sha256": "e16655349b6411ac5863b70a53a745c97bc4c7e5c98a86842a559c33a8a239ff",
+      "source_paths": [
+        "airplane/assets/res/effect/cloud/effectsTextures136.png",
+        "res/effect/cloud/effectsTextures136.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/cloud/smoke3.png",
+      "sha256": "146b0eff196ef2ff49e226878c292b3d7cb17d90c9c4739a4fdf323a1cff0ac7",
+      "source_paths": [
+        "airplane/assets/res/effect/cloud/smoke3.png",
+        "res/effect/cloud/smoke3.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/explode/flarecore04.png",
+      "sha256": "dbbded161c55bd6361563984f89bd02774983353b573e3750042505e50353243",
+      "source_paths": [
+        "airplane/assets/res/effect/explode/flarecore04.png",
+        "res/effect/explode/flarecore04.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/explode/fxcloudwhite2.png",
+      "sha256": "a36e58a20f88b6036d6c9c55659eb0c1935dda239a95d21762f108f146033605",
+      "source_paths": [
+        "airplane/assets/res/effect/explode/fxcloudwhite2.png",
+        "res/effect/explode/fxcloudwhite2.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/explode/genericexplosionbigsheet.png",
+      "sha256": "b18c9604cc7e09189c7c180c16efe2b577073d78da81d8f140fe4b24618c195e",
+      "source_paths": [
+        "airplane/assets/res/effect/explode/genericexplosionbigsheet.png",
+        "res/effect/explode/genericexplosionbigsheet.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/explode/glowparticlesgenericsheet.png",
+      "sha256": "b083e34a784cd619594c0c6a1ca35de61af306d8ed8de9a663225a2e91627b9b",
+      "source_paths": [
+        "airplane/assets/res/effect/explode/glowparticlesgenericsheet.png",
+        "res/effect/explode/glowparticlesgenericsheet.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/explode/path.png",
+      "sha256": "133b680ce67c45ee01eca6081a4e3daccf329a3d41620b834ce433f22a6cdb07",
+      "source_paths": [
+        "airplane/assets/res/effect/explode/path.png",
+        "res/effect/explode/path.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/tailFlame/flame01.png",
+      "sha256": "6699c151d88a064beea593e730a65b53e389cd4bbac9439ef46f793e88f948fb",
+      "source_paths": [
+        "airplane/assets/res/effect/tailFlame/flame01.png",
+        "res/effect/tailFlame/flame01.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/uiAni/fightBoxSettlement.png",
+      "sha256": "024ae99c62230dd353fd3bb31f4a93e218ea5b73fcea20c6a5a76a05e4f9411c",
+      "source_paths": [
+        "airplane/assets/res/effect/uiAni/fightBoxSettlement.png",
+        "res/effect/uiAni/fightBoxSettlement.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/effect/uiAni/glow01.png",
+      "sha256": "cbdea8c19a54376554ed9955b8519548f378fd18b5d97ab9dd7efe0c204b664d",
+      "source_paths": [
+        "airplane/assets/res/effect/uiAni/glow01.png",
+        "res/effect/uiAni/glow01.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/ball/ball.FBX",
+      "sha256": "d0de1615975a970262691f22f95a68490581dfe03850853a1393ed3316cc72be",
+      "source_paths": [
+        "airplane/assets/res/model/ball/ball.FBX",
+        "res/model/ball/ball.FBX"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/ball/ball.jpg",
+      "sha256": "7868bf111267ff685ae92f3a71029859f87349729168f56c4d6e47ff7bd9c9cb",
+      "source_paths": [
+        "airplane/assets/res/model/ball/ball.jpg",
+        "res/model/ball/ball.jpg"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/fightIconBullet/fightIconBullet01.png",
+      "sha256": "8b51c8a0e3e944b72d6b2f176be881864a61986f458d4d42ba2f053a8a56f699",
+      "source_paths": [
+        "airplane/assets/res/model/fightIconBullet/fightIconBullet01.png",
+        "res/model/fightIconBullet/fightIconBullet01.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/fightIconBullet/fightIconBullet02.png",
+      "sha256": "05f44acc6b63c02715349ad698eb888b1306daaa0de4190baf17f69e577ca51c",
+      "source_paths": [
+        "airplane/assets/res/model/fightIconBullet/fightIconBullet02.png",
+        "res/model/fightIconBullet/fightIconBullet02.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/fightIconBullet/fightIconBullet03.png",
+      "sha256": "526467e9d470817c6c42b6d689e5a820c4056229af180f891f7c90c1d0ac3a09",
+      "source_paths": [
+        "airplane/assets/res/model/fightIconBullet/fightIconBullet03.png",
+        "res/model/fightIconBullet/fightIconBullet03.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/plane01/plane01.FBX",
+      "sha256": "c645fcc713df70408e0d4456c67d874d01b315e474a2dce0195ffb85d02b5d2b",
+      "source_paths": [
+        "airplane/assets/res/model/plane01/plane01.FBX",
+        "res/model/plane01/plane01.FBX"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/plane01/plane01.jpg",
+      "sha256": "bb2debdd0230fc097439dc7c0825dfd65421445a240f0275369c92e95a3afb7b",
+      "source_paths": [
+        "airplane/assets/res/model/plane01/plane01.jpg",
+        "res/model/plane01/plane01.jpg"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/plane02/plane02.FBX",
+      "sha256": "faeee504ae59585a89f91afd9814c6757427fdab407407e08ae27655a084b159",
+      "source_paths": [
+        "airplane/assets/res/model/plane02/plane02.FBX",
+        "res/model/plane02/plane02.FBX"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/plane02/plane02.jpg",
+      "sha256": "7c8739a11b4fd6910ecb6dcb4d660f9739be3172cdeb38aad1184dcabe9ecbf3",
+      "source_paths": [
+        "airplane/assets/res/model/plane02/plane02.jpg",
+        "res/model/plane02/plane02.jpg"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/plane03/plane03.FBX",
+      "sha256": "1cdf80122e4b9f01bc972e61f65865f5ef48cc38b33521c0b0cb9af014e7ca16",
+      "source_paths": [
+        "airplane/assets/res/model/plane03/plane03.FBX",
+        "res/model/plane03/plane03.FBX"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/plane03/plane03.jpg",
+      "sha256": "0e35a24847ad6f23982bf2fb53b29c817b582066cb07f4275ddd26acd399d314",
+      "source_paths": [
+        "airplane/assets/res/model/plane03/plane03.jpg",
+        "res/model/plane03/plane03.jpg"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/stone/coreWind.png",
+      "sha256": "3fe251cc57ef17b45d238f87a5e0fb1469034da5301885aa72adcc3a4134827f",
+      "source_paths": [
+        "airplane/assets/res/model/stone/coreWind.png",
+        "res/model/stone/coreWind.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/stone/effectsTextures16451.png",
+      "sha256": "a75ee9aef71c927457dcb474b91fc63611d2123d86367ddb862840f6d0b163af",
+      "source_paths": [
+        "airplane/assets/res/model/stone/effectsTextures16451.png",
+        "res/model/stone/effectsTextures16451.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/stone/lightning001.png",
+      "sha256": "3b12827a55bd5a2c663f96626a21bba11631470435fe8e430245f9385c99ec69",
+      "source_paths": [
+        "airplane/assets/res/model/stone/lightning001.png",
+        "res/model/stone/lightning001.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/stone/lightningblue.png",
+      "sha256": "7cfdc98a8753baa21611423087643fa9307a234556d9f023fe9d93302c08c46a",
+      "source_paths": [
+        "airplane/assets/res/model/stone/lightningblue.png",
+        "res/model/stone/lightningblue.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/stone/lightningClamp012.png",
+      "sha256": "8c9eec4d08bf11a22dfb8d1f05f905f211310c0c7b39841bfe9423ba5122402c",
+      "source_paths": [
+        "airplane/assets/res/model/stone/lightningClamp012.png",
+        "res/model/stone/lightningClamp012.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/stone/stone.FBX",
+      "sha256": "bd1ab96eb78679f772ff4c2ae9ed1eea9beb33d4b64f56682435cc049f8ae283",
+      "source_paths": [
+        "airplane/assets/res/model/stone/stone.FBX",
+        "res/model/stone/stone.FBX"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/model/stone/stone.jpg",
+      "sha256": "3d20d35c410ab0c5641be94e9d995a67ed2809dae3dce1cf8059d50a99948f30",
+      "source_paths": [
+        "airplane/assets/res/model/stone/stone.jpg",
+        "res/model/stone/stone.jpg"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    }
+  ]
+}

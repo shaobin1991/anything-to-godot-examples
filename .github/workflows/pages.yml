@@ -1,0 +1,78 @@
+name: Build and deploy examples
+
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: Publish the verified site to GitHub Pages
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: examples-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check publication contents
+        run: python scripts/check_repository.py
+      - name: Check shared runtime packaging
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Cache verified Godot installation
+        uses: actions/cache@v4
+        with:
+          path: .tools/godot
+          key: godot-4.7.2-linux-x86-64-web-v1
+      - name: Install official editor and templates
+        run: python scripts/install_godot.py
+      - name: Export Web Release and generate gallery
+        run: python scripts/build_site.py --godot .tools/godot/Godot_v4.7.2-stable_linux.x86_64 --templates .tools/godot/templates
+      - name: Install browser verification
+        run: |
+          python -m pip install -r requirements-validation.txt
+          python -m playwright install --with-deps chromium
+      - name: Verify project-subpath loading and gameplay input
+        run: python scripts/check_site.py
+      - name: Preserve build and browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: validation
+          path: |
+            .build/*.json
+            .build/*.log
+            .build/screenshots/
+          if-no-files-found: error
+          include-hidden-files: true
+      - name: Package Pages site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check Pages configuration
+        uses: actions/configure-pages@v5
+      - name: Deploy verified site
+        id: deployment
+        uses: actions/deploy-pages@v4

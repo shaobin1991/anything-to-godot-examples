@@ -1,0 +1,11 @@
+{
+  "id": "cocos-blockgame",
+  "title": "BlockGame",
+  "engine": "Cocos2d-x",
+  "upstream": "https://github.com/josue-lopes/BlockGame/tree/e380a5ec47de0166d3205cb2b27f9170b63e7297",
+  "revision": "e380a5ec47de0166d3205cb2b27f9170b63e7297",
+  "license": "MIT",
+  "controls": "Arrow keys move; Up rotates; hold Down to drop.",
+  "limitations": "Original cropped board framing and source rotation behavior are retained.",
+  "assets": []
+}

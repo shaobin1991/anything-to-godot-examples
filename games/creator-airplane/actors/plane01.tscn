@@ -1,0 +1,9 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PackedScene" path="res://assets/model/plane01/plane01.FBX" id="1"]
+[ext_resource type="Texture2D" path="res://assets/model/plane01/plane01.jpg" id="2"]
+[sub_resource type="StandardMaterial3D" id="Mat"]
+albedo_texture = ExtResource("2")
+roughness = 0.8
+[node name="plane01" type="Node3D"]
+[node name="Body" parent="." instance=ExtResource("1")]
+scale = Vector3(8,8,8)

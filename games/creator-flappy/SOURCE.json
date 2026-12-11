@@ -1,0 +1,180 @@
+{
+  "id": "creator-flappy",
+  "title": "Flappy Bird",
+  "engine": "Cocos Creator",
+  "upstream": "https://github.com/Ade0408/FlappyBird/tree/91653b12158962b61eb8292413dd5b876610869e",
+  "revision": "91653b12158962b61eb8292413dd5b876610869e",
+  "license": "MIT",
+  "controls": "Click to start; click again to flap. Use the replay button after a collision.",
+  "limitations": "Movement follows a fixed 60 Hz step. The source ranking button has no handler.",
+  "assets": [
+    {
+      "file": "assets/ADD.wav",
+      "sha256": "2d32355f43f953ec16868a5f49907e3d9c3126ee7db506e639055957f933b386",
+      "source_paths": [
+        "assets/Audio/ADD.wav"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/bg_day.png",
+      "sha256": "528f128af868f693c3f7e3aa859c1a38c1160e1e141397a2d5497449b750dcf5",
+      "source_paths": [
+        "assets/Resource/bg_day.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/bg_night.png",
+      "sha256": "63285d0bd4e69ec9e8c5d6bc4679e2f20f79cc8128bc78ddb45caa5080d4b790",
+      "source_paths": [
+        "assets/Resource/bg_night.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/bird0_0.png",
+      "sha256": "25b2e88ec6cbad0dc7d2d7e6bd1cecb15fca581c4a6789228f76066a204dfa03",
+      "source_paths": [
+        "assets/Resource/bird0_0.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/bird0_1.png",
+      "sha256": "524d38ca47d7b2ebaffa2b5588fd8c1a873c07005766a863265522f22d75404d",
+      "source_paths": [
+        "assets/Resource/bird0_1.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/bird0_2.png",
+      "sha256": "30bec0ea557d09179c2037957044ec9a4e698eed964ed69b03c7e1152aba763b",
+      "source_paths": [
+        "assets/Resource/bird0_2.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/btnScore.png",
+      "sha256": "f884c256846cf6ae97607dd0b9f23ff775cf7ab2a0fbbae01d258caa7489615a",
+      "source_paths": [
+        "assets/Resource/btnScore.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/DIE.wav",
+      "sha256": "c13ca62a5d8e678e7f6f932f7a5ca482aaf68a8b13555bcaa698402fc0333b63",
+      "source_paths": [
+        "assets/Audio/DIE.wav"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/glod.png",
+      "sha256": "d8749513341c4321a452d087a1cd588066b16d757b0006cfb124d39ac4db11a7",
+      "source_paths": [
+        "assets/Resource/glod.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/jump.mp3",
+      "sha256": "fb60096b898ecc531e8fdc2fff4a597617080c8e3c82788b7f245907838ba408",
+      "source_paths": [
+        "assets/Audio/jump.mp3"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/JUMP.wav",
+      "sha256": "4977c32f3db5334d173a20e13d9521cc0f61e0140b1022250d91ee23df758fb8",
+      "source_paths": [
+        "assets/Audio/JUMP.wav"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/land.png",
+      "sha256": "1ae238fefc8336e38e4904543c2a6b05587359b223023d0a44b2beaa0524edc0",
+      "source_paths": [
+        "assets/Resource/land.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mikado_outline_shadow.fnt",
+      "sha256": "4a06faa29e1c62de3bd3b36fb706ed97154d76aa1f44f05aa74259be66593041",
+      "source_paths": [
+        "assets/Font/mikado_outline_shadow.fnt"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/mikado_outline_shadow.png",
+      "sha256": "1ccb4ad58cdc648ff4e5eaf212daf0175539158cf1df637b0db50eb3ddfb9e72",
+      "source_paths": [
+        "assets/Font/mikado_outline_shadow.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/new.png",
+      "sha256": "e5c7f51c8ed33a5f876ee6bf7bb2a53f6b5b365f12bdeb33b02c99053b37e0ad",
+      "source_paths": [
+        "assets/Resource/new.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/pipeDown.png",
+      "sha256": "84b20f9a66399d38596c84729d523bb03edbdce24abf784400ce0812a1205055",
+      "source_paths": [
+        "assets/Resource/pipeDown.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/pipeUp.png",
+      "sha256": "bb9f0fa3ffc95ac77a933ae626b71e199547769be3a2d658d1ccf9f05ca94af3",
+      "source_paths": [
+        "assets/Resource/pipeUp.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/play_1.png",
+      "sha256": "7926f4faa93403a6e717f030d389af7aeaccd3254d216e09722598ece62f315c",
+      "source_paths": [
+        "assets/Resource/play_1.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/scorePanel.png",
+      "sha256": "0f89da0c05660be375069ea88987e1533bac66c3354f51551e3a17605a64292b",
+      "source_paths": [
+        "assets/Resource/scorePanel.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/tutorial.png",
+      "sha256": "fe3ff47660b47c29c7e4df839cc88ff4b2c0ed818fd7c3db0d6abdb8a4fc61d5",
+      "source_paths": [
+        "assets/Resource/tutorial.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    },
+    {
+      "file": "assets/yinpai.png",
+      "sha256": "c80abd492d77cfd7b8c1f1d0acf4625f4ebab4281816bbf055bbe759640b86af",
+      "source_paths": [
+        "assets/Resource/yinpai.png"
+      ],
+      "license": "MIT (upstream repository declaration)"
+    }
+  ]
+}
